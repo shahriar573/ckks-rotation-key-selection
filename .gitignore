@@ -1,0 +1,6 @@
+.venv/
+data/real/
+build/
+__pycache__/
+*.pkl
+.pytest_cache/
