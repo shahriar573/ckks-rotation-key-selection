@@ -1,6 +1,13 @@
 .venv/
-data/real/
-build/
 __pycache__/
-*.pkl
+*.pyc
 .pytest_cache/
+build/
+ckks/cpp/build/
+*.pkl
+*.key
+*.secret
+.env
+*.bak.xlsx
+# private data: never commit
+data/real/
